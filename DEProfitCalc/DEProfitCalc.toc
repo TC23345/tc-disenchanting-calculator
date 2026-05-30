@@ -1,0 +1,28 @@
+## Interface: 20505
+## Title: DE Profit Calculator
+## Notes: Disenchant profitability tracker for TBC green items. Multi-bracket yield tables, bag scanning, AH price tracking, batch EV analysis.
+## Author: GrowthSaloon
+## Version: 1.0.0
+## IconTexture: Interface\Icons\INV_Enchant_Disenchant
+## X-Category: Auction House & Vendors
+## X-Website: https://github.com/TC23345/tc-disenchanting-calculator
+## X-License: MIT
+## SavedVariables: DEProfitCalcDB
+## SavedVariablesPerCharacter: DEProfitCalcCharDB
+
+core/Constants.lua
+core/DETables.lua
+core/Calc.lua
+core/Batch.lua
+core/Scan.lua
+core/PriceTracking.lua
+core/History.lua
+core/Bootstrap.lua
+ui/Widgets.lua
+ui/Hotkey.lua
+ui/Minimap.lua
+ui/Layout.lua
+ui/TabResults.lua
+ui/TabAnalysis.lua
+ui/TabInput.lua
+ui/Init.lua
